@@ -13,3 +13,5 @@ I put a private service behind WireGuard, then found nginx still serving it publ
 after an unrelated container went down.
 
 **Working with:** Python · FastAPI · Kubernetes · PostgreSQL · Redis · Celery · Docker · Linux · nginx · WireGuard
+
+**Currently exploring:** Github Actions · Prometheus & Grafana
