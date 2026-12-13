@@ -1,7 +1,6 @@
-Backend and infrastructure engineer, mostly in Python.
+Backend and infrastructure engineer, mostly using Python.
 
-I build APIs with FastAPI and Postgres, and I'm working my way down the stack:
-Linux internals, containers, Kubernetes.
+I build APIs with FastAPI, Postgres, and run them myself on Linux, using Kubernetes.
 
 **Live:** [discord2.xyz](https://discord2.xyz). A realtime chat app inspired by Discord,
 self-hosted on a DigitalOcean droplet behind nginx and Cloudflare.
@@ -14,4 +13,4 @@ after an unrelated container went down.
 
 **Working with:** Python · FastAPI · Kubernetes · PostgreSQL · Redis · Celery · Docker · Linux · nginx · WireGuard
 
-**Currently exploring:** Github Actions · Prometheus & Grafana
+**Currently exploring:** CI/CD with GitHub Actions · Prometheus · Grafana
